@@ -312,6 +312,9 @@ Collections of specialized Claude Code skills.
 
 11. [staruhub/ClaudeSkills](https://github.com/staruhub/ClaudeSkills) - ⭐ 113
    - Some sharing on Claude Skills
+
+12. [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - ⭐ 763 | 📊 13 skills ⏰2026-11-28
+   - Open source skill collection for Claude Code, Cursor and Codex. The main skill plans the work before coding and verifies the result with tests and formal checks before calling it done. Free and MIT licensed.
 ---
 
 ### 🏭 Skill Development Tools

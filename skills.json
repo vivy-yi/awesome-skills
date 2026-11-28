@@ -673,6 +673,12 @@
     "url": "https://github.com/AMAP-ML/SkillClaw"
   },
   {
+    "name": "DeadInternetStudios/100x-engineer-skill",
+    "stars": 763,
+    "desc": "Open source skill collection for Claude Code, Cursor and Codex that plans work before coding and verifies it with tests and formal checks.",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+  },
+  {
     "name": "wrtnlabs/autobe",
     "stars": 755,
     "desc": "AI Vibe Coding Agent of TS backend server, enhanced by compiler skills, generating 100% working code",
